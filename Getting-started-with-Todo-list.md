@@ -1,7 +1,7 @@
 ## Quick Start
 1. Clone the repository
 2. Run index.html in your browser
-## How Todo-list Can Help You Manage Your Days Better
+## How Todo-list Can Help You Manage Your Task
 ![](https://user-images.githubusercontent.com/41244655/114721519-e58ac500-9d30-11eb-91c8-873b5c539261.png)
 * To add new todo simply click onto field with text What needs to be done? type name of new todo and press enter.
 
