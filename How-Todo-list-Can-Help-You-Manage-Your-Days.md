@@ -2,7 +2,7 @@
 
 * To change name of existing todo double left click this name and press enter after finish editing.
 
-* To change status of active todo to completed or completed todo to active simply click this boxx.
+* To change status of active todo to completed or completed todo to active simply click this box.
 
 * To change status of all active todos to completed or all completed todos to active (when completed) click this field.
 
