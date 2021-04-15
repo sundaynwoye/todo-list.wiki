@@ -1,18 +1,5 @@
 Our todo-list-app is an application using MVC architecture.
 
-MVC stands for MODEL - VIEW - CONTROLLER.
+MVC is short for Model, View, and Controller. MVC is a popular way of organizing your code. The big idea behind MVC is that each section of your code has a purpose, and those purposes are different. Some of your code holds the data of your app, some of your code makes your app look nice, and some of your code controls how your app functions.
 
-MODEL, VIEW and CONTROLLER are three different entities separate from each other.
-
-MODEL and VIEW never interacts together. They can do it only through CONTROLLER. MODEL and VIEW can interact only with CONTROLLER. CONTROLLER is only one entity which can interact with MODEL and VIEW and it acts like connection between them.
-
-MODEL
-Model is responsible for managing the data of the application. It receives user input from the controller. He is responsible for CRUD (create, read, update and delete) operations. Our model is using local storage to save our todos.
-
-VIEW
-View is a presentation of the model in a particular format - in our case displaying All, Active or Completed todos (route). It also let user to interact with displayed data.
-
-CONTROLLER
-Controller responds to the user input from View and performs interactions with Model. It also reading data from Model and passing it to the view.
-
-By using MVC architecture our application works like Single Page Application (SPA) - that means user can interact with todos without reloading webpage.
+Model: Model code typically reflects real-world things. This code can hold raw data, or it will define the essential components of your app. For instance, if you were building a To-do app, the model code would define what a “task” is and what a “list” is – since those are the main components of a todo app. View: View code is made up of all the functions that directly interact with the user. This is the code that makes your app look nice, and otherwise defines how your user sees and interacts with it. Controller: Controller code acts as a liaison between the Model and the View, receiving user input and deciding what to do with it. It’s the brains of the application, and ties together the model and the view.
