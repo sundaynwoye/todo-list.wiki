@@ -1,1 +1,1 @@
-OpenClassrooms Project-8
+Front-end development project-8 - Openclassrooms
