@@ -1,6 +1,6 @@
 The following bugs were found in the application code:
-
 1. Bug which not allows adding new todos to the list (simple typo bug).
+
 LOCATION: controller.js line 95
 
 Controller.prototype.adddItem = function (title) {
