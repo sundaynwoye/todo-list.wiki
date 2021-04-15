@@ -1,5 +1,5 @@
 The following bugs were found in the application code:
-Bug which not allows adding new todos to the list (simple typo bug).
+1. Bug which not allows adding new todos to the list (simple typo bug).
 
 LOCATION: controller.js line 95
 
