@@ -3,6 +3,7 @@ Our todo-list-app is an application using MVC architecture.
 MVC stands for MODEL - VIEW - CONTROLLER.
 
 MODEL, VIEW and CONTROLLER are three different entities separate from each other.
+
 MODEL and VIEW never interacts together. They can do it only through CONTROLLER. MODEL and VIEW can interact only with CONTROLLER. CONTROLLER is only one entity which can interact with MODEL and VIEW and it acts like connection between them.
 
 MODEL
