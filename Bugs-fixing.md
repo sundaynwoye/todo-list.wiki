@@ -28,7 +28,7 @@ Replaced with
 ```JavaScript
 var newId = Date.now();
 ```
-## Console log displayed message when user delete todo (unnessesary code and console log).
+## logging statements that may not be necessary.
 LOCATION: controller.js starting from line 165
 ```JavaScript
 items.forEach(function(item) {
