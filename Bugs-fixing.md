@@ -11,9 +11,13 @@ has been changed into
 LOCATION: store.js starting from line 84
 
 `var newId = "";
+
  var charset = "0123456789";
+
  for (var i = 0; i < 6; i++) {
+
    newId += charset.charAt(Math.floor(Math.random() * charset.length));
+
  }`
 
 has been changed into
