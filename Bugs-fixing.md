@@ -5,7 +5,7 @@ There were 2 bugs in the code:
 One of the bugs is severe enough that to-do items can't even be added!
 There are also some improvements in the code that were made that aren't necessarily bugs.
 
-The following correction were made:
+The following corrections were made:
 ## simple typo that to-do items can't even be added.
 LOCATION: controller.js line 95
 ```JavaScript
