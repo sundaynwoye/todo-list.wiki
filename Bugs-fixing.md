@@ -39,7 +39,7 @@ items.forEach(function(item) {
 ```
 Was removed
 
-## Missing id in input tag for toggle-all label (label is binded together with an id of HTML element) which prevent toggle all todos to completed works properly.
+## Missing id in input tag for toggle-all label which prevent toggle all todos to completed work properly.
 LOCATION: index.html line 16
 ```html
 <input class="toggle-all" type="checkbox">
