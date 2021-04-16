@@ -1,5 +1,10 @@
-The following bugs were found in the application code:
-## Bug which not allows adding new todos to the list (simple typo bug).
+There are 2 bugs in the code:
+* One bug is a simple typo.
+* One bug involves an introduction of potential conflict between duplicate IDs.
+One of the bugs is severe enough that to-do items can't even be added!
+There are also some improvements in the code that was made that aren't necessarily bugs.
+The following correction were made:
+## simple typo that to-do items can't even be added.
 LOCATION: controller.js line 95
 ```JavaScript
 Controller.prototype.adddItem
@@ -8,7 +13,7 @@ Changed to
 ```JavaScript
 Controller.prototype.addItem
 ```
-## Bug which may leads to potential conflict between duplicate IDs (ID for new todos has been generated randomly which could leads to create duplicated ID's).
+## Bug which involves an introduction of potential conflict between duplicate IDs.
 LOCATION: store.js starting from line 84
 ```JavaScript
 var newId = "";
