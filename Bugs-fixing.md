@@ -3,6 +3,7 @@ The following bugs were found in the application code:
 LOCATION: controller.js line 95
 
 Controller.prototype.adddItem = function (title) {
+
 has been changed into
 
 Controller.prototype.addItem = function (title) {
@@ -14,6 +15,7 @@ var charset = "0123456789";
 for (var i = 0; i < 6; i++) {
   newId += charset.charAt(Math.floor(Math.random() * charset.length));
 }
+
 has been changed into
 
 var newId = Date.now();
@@ -31,6 +33,7 @@ Peace of code above has been removed
 LOCATION: index.html line 16
 
 <input class="toggle-all" type="checkbox">
+
 has been changed into
 
 <input id="toggle-all" class="toggle-all" type="checkbox">
