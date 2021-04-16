@@ -10,15 +10,15 @@ has been changed into
 ## Bug which may leads to potential conflict between duplicate IDs (ID for new todos has been generated randomly which could leads to create duplicated ID's).
 LOCATION: store.js starting from line 84
 
-`var newId = "";
+`var newId = "";`
 
- var charset = "0123456789";
+`var charset = "0123456789";`
 
- for (var i = 0; i < 6; i++) {
+`for (var i = 0; i < 6; i++) {`
 
-   newId += charset.charAt(Math.floor(Math.random() * charset.length));
+  `newId += charset.charAt(Math.floor(Math.random() * charset.length));`
 
- }`
+`}`
 
 has been changed into
 
