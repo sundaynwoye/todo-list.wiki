@@ -27,6 +27,7 @@ items.forEach(function(item) {
     console.log("Element with ID: " + id + " has been removed.");
   }
 );
+
 Peace of code above has been removed
 
 ## Missing id in input tag for toggle-all label (label is binded together with an id of HTML element) which prevent toggle all todos to completed works properly.
