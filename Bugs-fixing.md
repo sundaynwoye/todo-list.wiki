@@ -11,9 +11,13 @@ Controller.prototype.addItem = function (title) {
 LOCATION: store.js starting from line 84
 
 var newId = "";
+
 var charset = "0123456789";
+
 for (var i = 0; i < 6; i++) {
+
   newId += charset.charAt(Math.floor(Math.random() * charset.length));
+
 }
 
 has been changed into
@@ -23,9 +27,13 @@ var newId = Date.now();
 LOCATION: controller.js starting from line 165
 
 items.forEach(function(item) {
+
   if (item.id === id) {
+
     console.log("Element with ID: " + id + " has been removed.");
+
   }
+
 );
 
 Peace of code above has been removed
