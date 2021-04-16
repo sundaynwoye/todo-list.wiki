@@ -2,11 +2,11 @@ The following bugs were found in the application code:
 ## Bug which not allows adding new todos to the list (simple typo bug).
 LOCATION: controller.js line 95
 ```JavaScript
-Controller.prototype.adddItem = function (title) {
+Controller.prototype.adddItem
 ```
-has been changed into
+Changed to
 ```JavaScript
-Controller.prototype.addItem = function (title) {
+Controller.prototype.addItem
 ```
 ## Bug which may leads to potential conflict between duplicate IDs (ID for new todos has been generated randomly which could leads to create duplicated ID's).
 LOCATION: store.js starting from line 84
@@ -17,7 +17,7 @@ for (var i = 0; i < 6; i++) {
   newId += charset.charAt(Math.floor(Math.random() * charset.length));
 }
 ```
-has been changed into
+Replaced with
 ```JavaScript
 var newId = Date.now();
 ```
@@ -30,14 +30,14 @@ items.forEach(function(item) {
   }
 );
 ```
-Peace of code above has been removed
+Was removed
 
 ## Missing id in input tag for toggle-all label (label is binded together with an id of HTML element) which prevent toggle all todos to completed works properly.
 LOCATION: index.html line 16
 ```html
 <input class="toggle-all" type="checkbox">
 ```
-has been changed into
+Changed to
 ```html
 <input id="toggle-all" class="toggle-all" type="checkbox">
 ```
