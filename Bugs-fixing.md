@@ -1,6 +1,7 @@
 There were 2 bugs in the code:
 * One bug is a simple typo.
 * One bug involves an introduction of potential conflict between duplicate IDs.
+
 One of the bugs is severe enough that to-do items can't even be added!
 There were also some improvements in the code that were made that aren't necessarily bugs.
 
