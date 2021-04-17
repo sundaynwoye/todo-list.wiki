@@ -1,6 +1,4 @@
-Audit was performed by using Chrome browser (version 75.0.3770.100 - 64bit).
-It has been done by using Developer Tools.
-System - Windows 8.1.
+The following Web Performance Audit was done using Chrome’s Developer Tools. 
 ## Competitor site
 http://todolistme.net/
 
