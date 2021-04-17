@@ -25,3 +25,5 @@ Sum of all time periods between FCP and Time to Interactive, when task length ex
 
 * Cumulative Layout Shift<br>
 Cumulative Layout Shift measures the movement of visible elements within the viewport.
+
+![](https://user-images.githubusercontent.com/41244655/115099726-aaa2b000-9f2f-11eb-80a6-725eacdf358b.PNG)
