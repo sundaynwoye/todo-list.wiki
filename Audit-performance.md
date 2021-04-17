@@ -38,4 +38,4 @@ For users on slow connections, external scripts (Google Ads) dynamically injecte
 * Resources are blocking the first paint of your page. Consider delivering critical JS/CSS inline and deferring all non-critical JS/styles.
 * Consider reducing the length of chains, reducing the download size of resources, or deferring the download of unnecessary resources to improve page load.
 ## Conclusion
-App todo-list-app performs very efficient comparing to competitor. There is a space for further developments with regards of keeping app small and quick. It would be optimal to use dedicated CSS and continuing using vanilla JavaScript.
+Todo-list app performs very efficient compared to competitor site. There is a space for further developments with regards of keeping app small and quick.
