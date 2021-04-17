@@ -5,7 +5,7 @@ Todo-list is a task management app to help you stay organized and manage your da
   * [Quick Start](quick-start)
   * [How Todo-list Can Help You Manage Your Task](https://github.com/sundaynwoye/todo-list/wiki/Getting-started-with-Todo-list#how-todo-list-can-help-you-manage-your-task)
 * How it works (technically)
-  * MVC in the todo-list app
+  * [MVC in the todo-list app](https://github.com/sundaynwoye/todo-list/wiki/How-it-works-(technically)#mvc-in-the-todo-list-app)
 * Bugs fixing
 * Adding tests
 * Audit performance
