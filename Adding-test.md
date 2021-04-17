@@ -14,4 +14,4 @@ To run the unit jasmine test follow steps below:
 * should add a new todo to the model
 * should remove an entry from the model
 
-All tests were successful (see image below).
+All tests were successful.
