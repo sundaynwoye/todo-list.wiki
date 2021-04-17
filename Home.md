@@ -5,6 +5,7 @@ Todo-list is a task management app to help you stay organized and manage your da
   * QuicK Start
   * How Todo-list Can Help You Manage Your Task
 * How it works (technically)
+  * MVC in the todo-list app
 * Bugs fixing
 * Adding tests
 * Audit performance
