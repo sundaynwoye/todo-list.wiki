@@ -27,3 +27,5 @@ Sum of all time periods between FCP and Time to Interactive, when task length ex
 Cumulative Layout Shift measures the movement of visible elements within the viewport.
 
 ![](https://user-images.githubusercontent.com/41244655/115099908-f4d86100-9f30-11eb-92cd-c6ec2b2df200.PNG)
+
+For users on slow connections, external scripts dynamically injected via `document.write()` can delay page load by tens of seconds.
