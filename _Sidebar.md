@@ -7,3 +7,5 @@
 [Bugs fixing](https://github.com/sundaynwoye/todo-list/wiki/Bugs-fixing)
 
 [Adding test](https://github.com/sundaynwoye/todo-list/wiki/Adding-test)
+
+[Audit performance](https://github.com/sundaynwoye/todo-list/wiki/Audit-performance)
