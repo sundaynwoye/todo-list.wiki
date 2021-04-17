@@ -28,4 +28,4 @@ Cumulative Layout Shift measures the movement of visible elements within the vie
 
 ![](https://user-images.githubusercontent.com/41244655/115099908-f4d86100-9f30-11eb-92cd-c6ec2b2df200.PNG)
 
-For users on slow connections, external scripts dynamically injected via `document.write()` can delay page load by tens of seconds. e.g google ads
+For users on slow connections, external scripts (google ads) dynamically injected via `document.write()` can delay page load by tens of seconds.
