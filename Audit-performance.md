@@ -9,5 +9,9 @@ http://todolistme.net/
 ![](https://user-images.githubusercontent.com/41244655/115098624-ef771880-9f28-11eb-8d48-ac2f46bac2cf.PNG)
 
 * First Contentful Paint
-0.8 s
+
 First Contentful Paint marks the time at which the first text or image is painted.
+
+* Speed Index
+
+Speed Index shows how quickly the contents of a page are visibly populated.
