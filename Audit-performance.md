@@ -35,3 +35,7 @@ For users on slow connections, external scripts (Google Ads) dynamically injecte
 ![](https://user-images.githubusercontent.com/41244655/115110278-78ff0880-9f72-11eb-925e-c2c57632b507.PNG)
 
 ![](https://user-images.githubusercontent.com/41244655/115110538-d778b680-9f73-11eb-9f58-f32b09edf7f1.PNG)
+
+* HTTP/2 offers many benefits over HTTP/1.1, including binary headers and multiplexing.
+* Resources are blocking the first paint of your page. Consider delivering critical JS/CSS inline and deferring all non-critical JS/styles.
+* Consider reducing the length of chains, reducing the download size of resources, or deferring the download of unnecessary resources to improve page load.
