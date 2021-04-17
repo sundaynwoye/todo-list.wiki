@@ -7,3 +7,7 @@ http://todolistme.net/
 ![](https://user-images.githubusercontent.com/41244655/115097436-23027480-9f22-11eb-9e0d-49ee5f1c4d33.PNG)
 ### Performance
 ![](https://user-images.githubusercontent.com/41244655/115098624-ef771880-9f28-11eb-8d48-ac2f46bac2cf.PNG)
+
+* First Contentful Paint
+0.8 s
+First Contentful Paint marks the time at which the first text or image is painted.
