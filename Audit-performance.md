@@ -33,3 +33,5 @@ For users on slow connections, external scripts (Google Ads) dynamically injecte
 ![](https://user-images.githubusercontent.com/41244655/115110191-13ab1780-9f72-11eb-8537-9ed19dadb59e.PNG)
 
 ![](https://user-images.githubusercontent.com/41244655/115110278-78ff0880-9f72-11eb-925e-c2c57632b507.PNG)
+
+![](https://user-images.githubusercontent.com/41244655/115110538-d778b680-9f73-11eb-9f58-f32b09edf7f1.PNG)
