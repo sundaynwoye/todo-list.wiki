@@ -1,9 +1,9 @@
-Tests were created using Jasmine, an open source testing framework for JavaScript.
+Tests has been created by using Jasmine, an open source testing framework for JavaScript.
 
 To run the unit jasmine test follow steps below:
 1. Clone the repository
 2. Open SpecRunner.html in your browser, which you'll find in the test folder.
-## 9 tests has been added to the existing tests:
+## 9 tests were added to the existing tests:
 * should show entries on start-up
 * should show active entries
 * should show completed entries
