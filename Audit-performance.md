@@ -30,3 +30,4 @@ Cumulative Layout Shift measures the movement of visible elements within the vie
 
 For users on slow connections, external scripts (Google Ads) dynamically injected via `document.write()` can delay page load by tens of seconds.
 ## Todo-list app
+![](https://user-images.githubusercontent.com/41244655/115110191-13ab1780-9f72-11eb-8537-9ed19dadb59e.PNG)
