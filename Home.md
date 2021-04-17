@@ -2,8 +2,8 @@
 Todo-list is a task management app to help you stay organized and manage your day-to-day. You can use Todo-list to make shopping lists or task lists, take notes, record collections, plan an event, or set reminders to increase your productivity and focus on what matters to you. Todo-list makes it easy to stay organized and manage your life.
 ###  Features
 * Getting Started
-  * QuicK Start
-  * How Todo-list Can Help You Manage Your Task
+  * [Quick Start](quick-start)
+  * [How Todo-list Can Help You Manage Your Task](How-Todo-list-Can- Help-You-Manage-Your-Task)
 * How it works (technically)
   * MVC in the todo-list app
 * Bugs fixing
