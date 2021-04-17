@@ -2,6 +2,7 @@ Tests has been created by using Jasmine.
 Jasmine is an open source testing framework for JavaScript.
 
 To start test simply start SpecRunner.html file located in application main directory in test folder.
+
 To create or modify tests open and modify ControllerSpec.js file located in the same directory.
 ## 9 tests has been added to the existing tests:
 * should show entries on start-up
