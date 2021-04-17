@@ -12,4 +12,16 @@ http://todolistme.net/
 First Contentful Paint marks the time at which the first text or image is painted.
 
 * Speed Index<br>
-  Speed Index shows how quickly the contents of a page are visibly populated.
+Speed Index shows how quickly the contents of a page are visibly populated.
+
+* Largest Contentful Paint<br>
+Largest Contentful Paint marks the time at which the largest text or image is painted.
+
+* Time to Interactive<br>
+Time to interactive is the amount of time it takes for the page to become fully interactive.
+
+* Total Blocking Time<br>
+Sum of all time periods between FCP and Time to Interactive, when task length exceeded 50ms, expressed in milliseconds.
+
+* Cumulative Layout Shift<br>
+Cumulative Layout Shift measures the movement of visible elements within the viewport.
