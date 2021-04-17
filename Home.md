@@ -3,7 +3,7 @@ Todo-list is a task management app to help you stay organized and manage your da
 ###  Features
 * Getting Started
   * [Quick Start](quick-start)
-  * [How Todo-list Can Help You Manage Your Task](How-Todo-list-Can- Help-You-Manage-Your-Task)
+  * [How Todo-list Can Help You Manage Your Task](How Todo-list Can Help You Manage Your Task)
 * How it works (technically)
   * MVC in the todo-list app
 * Bugs fixing
