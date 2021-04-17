@@ -10,4 +10,4 @@ Todo-list is a task management app to help you stay organized and manage your da
 * Adding tests
 * Audit performance
   * [Competitor site](competitor-site)
-  * [Todo-list app](todo-list-app)
+  * [Todo-list app](https://github.com/sundaynwoye/todo-list/wiki/Audit-performance#todo-list-app)
