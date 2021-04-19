@@ -9,7 +9,7 @@
 
 * To change status of active todo to completed or completed todo to active simply click on the empty circle to the left of the task.
 
-* To check off all of your to-do items at once, simply click on the arrow above the checkboxes. This will mark all of your items as complete and cross them out. Conversely, If you would like to restore those items to their previous active status, simply click on the arrow again and they will become active.
+* To check off all of your to-do items at once, simply click on the arrow above the checkboxes. This will mark all of your items as complete and cross them out. Also, If you would like to restore those items to their previous active status, simply click on the arrow again and they will become active.
 
 * In the bottom left area of the app you will see how many todos is still active (not completed).
 
