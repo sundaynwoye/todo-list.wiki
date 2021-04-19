@@ -13,7 +13,7 @@
 
 * In the bottom left area of the app you will see how many todos is still active (not completed).
 
-* This filter buttons will let you change view to display all todos or only active or completed todos.
+* To view just the active items on your list, click the Active button. To view the completed items on your list, click the Completed button. And to restore the view to show all of the items on your list, click the All button.
 
 * To delete one active or completed todo hover over its name and click this X when appear.
 
