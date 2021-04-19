@@ -3,13 +3,13 @@
 2. Run index.html in your browser
 ## How Todo-list Can Help You Manage Your Task
 ![](https://user-images.githubusercontent.com/41244655/114721519-e58ac500-9d30-11eb-91c8-873b5c539261.png)
-* To add new todo simply click onto field with text What needs to be done? type name of new todo and press enter.
+* To add new todo simply click on the input field with text What needs to be done? type name of new todo and press enter.
 
-* To change name of existing todo double left click this name and press enter after finish editing.
+* To change name of existing todo double click on the item you wish to edit and press enter after finish editing.
 
-* To change status of active todo to completed or completed todo to active simply click this box.
+* To change status of active todo to completed or completed todo to active simply click on the empty circle to the left of the task.
 
-* To change status of all active todos to completed or all completed todos to active (when completed) click this field.
+* To check off all of your to-do items at once, simply click on the arrow above the checkboxes. This will mark all of your items as complete and cross them out. Conversely, If you would like to restore those items to their previous active status, simply click on the arrow again and they will become active.
 
 * Over here you will see how many todos is still active (not completed).
 
