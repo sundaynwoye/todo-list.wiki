@@ -11,10 +11,10 @@
 
 * To check off all of your to-do items at once, simply click on the arrow above the checkboxes. This will mark all of your items as complete and cross them out. Conversely, If you would like to restore those items to their previous active status, simply click on the arrow again and they will become active.
 
-* Over here you will see how many todos is still active (not completed).
+* In the bottom left area of the app you will see how many todos is still active (not completed).
 
 * This filter buttons will let you change view to display all todos or only active or completed todos.
 
 * To delete one active or completed todo hover over its name and click this X when appear.
 
-* To delete all completed todos click this element.
+* To delete all completed todos click on the Clear Completed button in the bottom right corner of the app.
